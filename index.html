@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Shin Cheol Kang | Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <header id="header">
+        <nav class="navbar container" aria-label="주 메뉴">
+            <a href="#hero" class="logo">SC KANG</a>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="theme-toggle"
+                    type="button"
+                    aria-label="다크 모드 전환"
+                    aria-pressed="false">🌙</button>
+
+            <button id="hamburger"
+                    type="button"
+                    aria-label="메뉴 열기"
+                    aria-controls="nav-menu"
+                    aria-expanded="false">☰</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container">
+                <p>Hello! Welcome to my portfolio.</p>
+                <h1>I am Shin Cheol Kang.</h1>
+                <p>
+                    General Modeling Theory,
+                    Framework-based Education and AI
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">
+                        View Projects
+                    </a>
+                    <a href="#contact" class="btn">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section reveal">
+            <div class="container">
+                <h2>About Me</h2>
+                <article class="about-content">
+                    <img src="images/profile.jpg"
+                         alt="강신철의 프로필 사진"
+                         class="profile">
+                    <div>
+                        <h3>Researcher and Educator</h3>
+                        <p>
+                            경영정보학을 연구하고 가르쳐 왔으며,
+                            일반모델링이론(Homo Modelus)과
+                            프레임워크 기반 교육을 연구하고 있습니다.
+                        </p>
+                        <p>
+                            현재 AI와 소프트웨어 개발 기술을
+                            학습하고 실제 프로젝트에 적용하고 있습니다.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills" class="section reveal">
+            <div class="container">
+                <h2>Skills</h2>
+                <ul class="skill-list">
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                    <li>Python</li>
+                    <li>Docker</li>
+                    <li>Git & GitHub</li>
+                    <li>Data Modeling</li>
+                    <li>General Modeling Theory</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="projects" class="section reveal">
+            <div class="container">
+                <h2>Projects</h2>
+                <p>My GitHub repositories</p>
+
+                <div id="project-filters"
+                     class="filters"
+                     aria-label="프로젝트 언어 필터">
+                    <button data-language="All"
+                            class="active"
+                            aria-pressed="true">All</button>
+                    <button data-language="Python"
+                            aria-pressed="false">Python</button>
+                    <button data-language="HTML"
+                            aria-pressed="false">HTML</button>
+                    <button data-language="JavaScript"
+                            aria-pressed="false">JavaScript</button>
+                </div>
+
+                <p id="project-status"
+                   role="status"
+                   aria-live="polite"></p>
+
+                <div id="project-list"
+                     class="project-grid"></div>
+
+                <button id="retry-button"
+                        class="btn"
+                        type="button"
+                        hidden>다시 시도</button>
+            </div>
+        </section>
+
+        <section id="contact" class="section reveal">
+            <div class="container">
+                <h2>Contact</h2>
+
+                <form id="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text"
+                               id="name"
+                               name="name"
+                               autocomplete="name"
+                               aria-describedby="name-error"
+                               required>
+                        <small id="name-error"
+                               class="error-message"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               autocomplete="email"
+                               aria-describedby="email-error"
+                               required>
+                        <small id="email-error"
+                               class="error-message"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message"
+                                  name="message"
+                                  rows="5"
+                                  aria-describedby="message-error"
+                                  required></textarea>
+                        <small id="message-error"
+                               class="error-message"></small>
+                    </div>
+
+                    <button type="submit" class="btn">
+                        Send Message
+                    </button>
+
+                    <p id="form-success"
+                       role="status"
+                       aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Shin Cheol Kang.</p>
+        <a href="https://github.com/ntiskang"
+           target="_blank"
+           rel="noopener noreferrer">GitHub</a>
+    </footer>
+
+    <button id="scroll-top"
+            type="button"
+            aria-label="맨 위로 이동"
+            hidden>↑</button>
+
+</body>
+</html>
