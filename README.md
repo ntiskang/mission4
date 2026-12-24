@@ -35,7 +35,9 @@ mission4/
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [01-environment.png](./evidence/01-environment.png)
+**증거화면:**
+
+![01-environment.png](./evidence/01-environment.png)
 
 ### 02. 프로젝트 구조
 
@@ -45,7 +47,9 @@ mission4/
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [02-directory.png](./evidence/02-directory.png)
+**증거화면:**
+
+![02-directory.png](./evidence/02-directory.png)
 
 ```powershell
 cd C:\Users\user\mission4
@@ -60,7 +64,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [03-live-server.png](./evidence/03-live-server.png)
+**증거화면:**
+
+![03-live-server.png](./evidence/03-live-server.png)
 
 ### 04. 시맨틱 HTML
 
@@ -70,7 +76,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [04-html-structure.png](./evidence/04-html-structure.png)
+**증거화면:**
+
+![04-html-structure.png](./evidence/04-html-structure.png)
 
 ### 05. HTML 초기 실행
 
@@ -80,7 +88,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [05-html-preview.png](./evidence/05-html-preview.png)
+**증거화면:**
+
+![05-html-preview.png](./evidence/05-html-preview.png)
 
 ### 06. CSS 스타일 작성
 
@@ -90,7 +100,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [06-css-code.png](./evidence/06-css-code.png)
+**증거화면:**
+
+![06-css-code.png](./evidence/06-css-code.png)
 
 ### 07. CSS 적용
 
@@ -100,7 +112,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [07-css-preview.png](./evidence/07-css-preview.png)
+**증거화면:**
+
+![07-css-preview.png](./evidence/07-css-preview.png)
 
 ### 08. DOM 및 이벤트
 
@@ -110,7 +124,11 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [08-dom-events.png](./evidence/08-dom-events.png) / [08-javascript-dom-event.png](./evidence/08-javascript-dom-event.png)
+**증거화면:**
+
+![08-dom-events.png](./evidence/08-dom-events.png)
+
+![08-javascript-dom-event.png](./evidence/08-javascript-dom-event.png)
 
 ### 09. 햄버거 메뉴
 
@@ -130,7 +148,11 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [10-1-light-mode.png](./evidence/10-1-light-mode.png) / [10-2-dark-mode.png](./evidence/10-2-dark-mode.png)
+**증거화면:**
+
+![10-1-light-mode.png](./evidence/10-1-light-mode.png)
+
+![10-2-dark-mode.png](./evidence/10-2-dark-mode.png)
 
 ### 11. 스크롤 이벤트
 
@@ -140,7 +162,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [11-2-after-scroll.png](./evidence/11-2-after-scroll.png)
+**증거화면:**
+
+![11-2-after-scroll.png](./evidence/11-2-after-scroll.png)
 
 ### 12. 스크롤 애니메이션
 
@@ -150,7 +174,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [12-3-animation-code.png](./evidence/12-3-animation-code.png) (코드 증거이며 실제 애니메이션 동작은 별도 확인 필요)
+**증거화면:** (코드 증거이며 실제 애니메이션 동작은 별도 확인 필요)
+
+![12-3-animation-code.png](./evidence/12-3-animation-code.png)
 
 ### 13. GitHub API JSON
 
@@ -160,7 +186,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [13-github-api-json.png](./evidence/13-github-api-json.png)
+**증거화면:**
+
+![13-github-api-json.png](./evidence/13-github-api-json.png)
 
 ### 14. 비동기 API 코드
 
@@ -170,7 +198,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [14-api-async-code.png](./evidence/14-api-async-code.png)
+**증거화면:**
+
+![14-api-async-code.png](./evidence/14-api-async-code.png)
 
 ### 15. 프로젝트 카드
 
@@ -180,7 +210,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [15-project-rendering.png](./evidence/15-project-rendering.png)
+**증거화면:**
+
+![15-project-rendering.png](./evidence/15-project-rendering.png)
 
 ### 16. 필수값 검증
 
@@ -190,7 +222,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [16-required-validation.png](./evidence/16-required-validation.png)
+**증거화면:**
+
+![16-required-validation.png](./evidence/16-required-validation.png)
 
 ### 17. 이메일 형식 검증
 
@@ -200,7 +234,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [17-email-validation.png](./evidence/17-email-validation.png)
+**증거화면:**
+
+![17-email-validation.png](./evidence/17-email-validation.png)
 
 ### 18. 폼 정상 제출
 
@@ -210,7 +246,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [18-form-success.png](./evidence/18-form-success.png)
+**증거화면:**
+
+![18-form-success.png](./evidence/18-form-success.png)
 
 ### 19. 상태 관리
 
@@ -220,7 +258,11 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [19-1-state-object.png](./evidence/19-1-state-object.png) / [19-2-render-function.png](./evidence/19-2-render-function.png)
+**증거화면:**
+
+![19-1-state-object.png](./evidence/19-1-state-object.png)
+
+![19-2-render-function.png](./evidence/19-2-render-function.png)
 
 ### 20. 데스크톱 화면
 
@@ -230,7 +272,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [20-desktop-responsive.png](./evidence/20-desktop-responsive.png)
+**증거화면:**
+
+![20-desktop-responsive.png](./evidence/20-desktop-responsive.png)
 
 ### 21. 태블릿 화면
 
@@ -240,7 +284,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [21-tablet-responsive.png](./evidence/21-tablet-responsive.png)
+**증거화면:**
+
+![21-tablet-responsive.png](./evidence/21-tablet-responsive.png)
 
 ### 22. 모바일 화면
 
@@ -250,7 +296,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [22-mobile-responsive.png](./evidence/22-mobile-responsive.png)
+**증거화면:**
+
+![22-mobile-responsive.png](./evidence/22-mobile-responsive.png)
 
 ### 23. localStorage 저장
 
@@ -260,7 +308,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [23-localstorage.png](./evidence/23-localstorage.png)
+**증거화면:**
+
+![23-localstorage.png](./evidence/23-localstorage.png)
 
 ### 24. 테마 유지
 
@@ -270,7 +320,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [24-darkmode-refresh.png](./evidence/24-darkmode-refresh.png)
+**증거화면:**
+
+![24-darkmode-refresh.png](./evidence/24-darkmode-refresh.png)
 
 ### 25. API 로딩
 
@@ -280,7 +332,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [25-api-loading.png](./evidence/25-api-loading.png)
+**증거화면:**
+
+![25-api-loading.png](./evidence/25-api-loading.png)
 
 ### 26. API 오류
 
@@ -290,7 +344,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [26-api-error.png](./evidence/26-api-error.png)
+**증거화면:**
+
+![26-api-error.png](./evidence/26-api-error.png)
 
 ### 27. API 재시도
 
@@ -300,7 +356,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [27-api-retry-success.png](./evidence/27-api-retry-success.png)
+**증거화면:**
+
+![27-api-retry-success.png](./evidence/27-api-retry-success.png)
 
 ### 28. 빈 데이터
 
@@ -310,7 +368,9 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [28-api-empty.png](./evidence/28-api-empty.png)
+**증거화면:**
+
+![28-api-empty.png](./evidence/28-api-empty.png)
 
 ### 29. HTTP 403 모의 테스트
 
@@ -320,7 +380,11 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [29-1-http403-code.png](./evidence/29-1-http403-code.png) / [29-2-http403-result.png](./evidence/29-2-http403-result.png)
+**증거화면:**
+
+![29-1-http403-code.png](./evidence/29-1-http403-code.png)
+
+![29-2-http403-result.png](./evidence/29-2-http403-result.png)
 
 ```javascript
 const originalFetch = window.fetch;
@@ -345,7 +409,9 @@ try {
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [30-1-filter-all.png](./evidence/30-1-filter-all.png) (All 화면만 해당하며 개별 언어 필터 동작은 별도 확인 필요)
+**증거화면:** (All 화면만 해당하며 개별 언어 필터 동작은 별도 확인 필요)
+
+![30-1-filter-all.png](./evidence/30-1-filter-all.png)
 
 ### 31. 시스템 테마
 
@@ -355,7 +421,11 @@ try {
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [31-1-system-light.png](./evidence/31-1-system-light.png) / [31-2-system-dark.png](./evidence/31-2-system-dark.png)
+**증거화면:**
+
+![31-1-system-light.png](./evidence/31-1-system-light.png)
+
+![31-2-system-dark.png](./evidence/31-2-system-dark.png)
 
 ### 33. Git 초기화 및 커밋
 
@@ -365,7 +435,9 @@ try {
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [33-git-commit.png.png](./evidence/33-git-commit.png.png)
+**증거화면:**
+
+![33-git-commit.png.png](./evidence/33-git-commit.png.png)
 
 ### GitHub 업로드 및 Pages 배포 (별도 증거화면 없음)
 
