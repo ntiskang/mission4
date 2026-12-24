@@ -25,7 +25,7 @@ mission4/
 └── evidence/ (미션 4 증거화면 36개 PNG)
 ```
 
-## 3. 미션 수행 절차 및 실행 결과
+## 3. 필수 과제 수행 절차 및 실행 결과
 
 ### 01. 개발 환경 확인
 
@@ -343,28 +343,6 @@ try {
 
 실제 호출 한도를 소진하지 않는 모의 테스트이다. 28번과 29번 테스트 후 새로고침 또는 재시도로 복구한다.
 
-### 30. 언어별 필터
-
-**수행 절차:** All, Python, HTML, JavaScript 버튼 클릭
-
-**실행 결과 확인 기준:** filter로 해당 언어 카드만 표시
-
-**증거화면:** (All 화면만 해당하며 개별 언어 필터 동작은 별도 확인 필요)
-
-![30-1-filter-all.png](./evidence/30-1-filter-all.png)
-
-### 31. 시스템 테마
-
-**수행 절차:** localStorage.removeItem("portfolio-theme") 실행 후 Rendering에서 prefers-color-scheme: light 및 dark를 각각 설정하고 새로고침
-
-**실행 결과 확인 기준:** 시스템 라이트 및 다크 모드 각각 적용
-
-**증거화면:**
-
-![31-1-system-light.png](./evidence/31-1-system-light.png)
-
-![31-2-system-dark.png](./evidence/31-2-system-dark.png)
-
 ### 33. Git 초기화 및 커밋
 
 **수행 절차:** git init; git branch -M main; git add .; git commit -m "Complete Mission 4 responsive portfolio"; git log --oneline
@@ -389,7 +367,37 @@ git status
 
 GitHub 저장소의 Settings → Pages → Deploy from a branch → main → / (root) → Save 순서로 배포한다. 배포 후 사이트 접속, 반응형 레이아웃, API 연동, 다크 모드 및 폼 검증을 확인한다. 실제 배포 및 업로드 결과는 확인 후 기록한다. 이 단계에는 별도의 증거화면을 첨부하지 않는다.
 
-## 4. 구현 기준 및 상태 관리
+## 4. 보너스 과제
+
+필수 과제와 별도로 언어별 프로젝트 필터와 시스템 테마 감지를 다룬다. 기존 증거 번호와 파일명은 유지한다.
+
+### 보너스 1. 언어별 프로젝트 필터 (증거 30)
+
+**구현 방법:** GitHub API로 가져온 저장소 목록을 유지하고, 선택한 언어를 `state.filter`에 저장한다. `filter()`로 표시 대상을 선택하고 `renderProjects()`로 화면을 갱신한다. All은 전체 목록을 표시한다.
+
+**수행 절차:** All, Python, HTML, JavaScript 버튼 클릭
+
+**실행 결과 확인 기준:** filter로 해당 언어 카드만 표시
+
+**증거화면:** (All 화면만 해당하며 개별 언어 필터 동작은 별도 확인 필요)
+
+![30-1-filter-all.png](./evidence/30-1-filter-all.png)
+
+### 보너스 2. 시스템 다크 모드 감지 (증거 31)
+
+**구현 방법:** `matchMedia("(prefers-color-scheme: dark)")`로 시스템 테마를 감지한다. 저장된 사용자 설정이 있으면 이를 우선 적용하고, 없으면 시스템 설정을 적용한다.
+
+**수행 절차:** localStorage.removeItem("portfolio-theme") 실행 후 Rendering에서 prefers-color-scheme: light 및 dark를 각각 설정하고 새로고침
+
+**실행 결과 확인 기준:** 시스템 라이트 및 다크 모드 각각 적용
+
+**증거화면:**
+
+![31-1-system-light.png](./evidence/31-1-system-light.png)
+
+![31-2-system-dark.png](./evidence/31-2-system-dark.png)
+
+## 5. 구현 기준 및 상태 관리
 
 | 항목 | 구현 기준 |
 |---|---|
@@ -406,10 +414,10 @@ GitHub 저장소의 Settings → Pages → Deploy from a branch → main → / (
 | 테마 클릭 | state.theme | renderTheme, data-theme 변경 |
 | API 요청 | state.projectStatus, repositories | renderProjects |
 | 폼 입력 및 제출 | state.errors | renderFieldError |
-| 필터 클릭 | state.filter | renderProjects |
+| 필터 클릭 (보너스) | state.filter | renderProjects |
 | 햄버거 클릭 | state.menuOpen | active 클래스 변경 |
 
-## 5. 실행 스크린샷
+## 6. 실행 스크린샷
 
 아래 이미지는 실제 파일을 저장하고 업로드하면 표시된다.
 
@@ -419,7 +427,7 @@ GitHub 저장소의 Settings → Pages → Deploy from a branch → main → / (
 
 ![다크 모드](./evidence/10-2-dark-mode.png)
 
-## 6. 미션 수행을 통해 배운 점
+## 7. 미션 수행을 통해 배운 점
 
 (실제 수행 후 자신의 경험에 맞게 확정할 학습 소감)
 
@@ -469,7 +477,7 @@ fetch와 async/await를 활용한 비동기 처리에서는 요청의 성공뿐 
 | 28 | [28-api-empty.png](./evidence/28-api-empty.png) | 빈 데이터 |
 | 29-1 | [29-1-http403-code.png](./evidence/29-1-http403-code.png) | HTTP 403 모의 테스트 코드 |
 | 29-2 | [29-2-http403-result.png](./evidence/29-2-http403-result.png) | HTTP 403 모의 테스트 결과 |
-| 30-1 | [30-1-filter-all.png](./evidence/30-1-filter-all.png) | All 필터 화면 (언어별 필터 검증 별도 필요) |
-| 31-1 | [31-1-system-light.png](./evidence/31-1-system-light.png) | 시스템 라이트 모드 |
-| 31-2 | [31-2-system-dark.png](./evidence/31-2-system-dark.png) | 시스템 다크 모드 |
+| 30-1 | [30-1-filter-all.png](./evidence/30-1-filter-all.png) | 보너스 1: All 필터 화면 (언어별 필터 검증 별도 필요) |
+| 31-1 | [31-1-system-light.png](./evidence/31-1-system-light.png) | 보너스 2: 시스템 라이트 모드 |
+| 31-2 | [31-2-system-dark.png](./evidence/31-2-system-dark.png) | 보너스 2: 시스템 다크 모드 |
 | 33 | [33-git-commit.png.png](./evidence/33-git-commit.png.png) | Git 초기화 및 커밋 |
