@@ -88,6 +88,12 @@ tree /F
 
 **실행 결과 확인 기준:** 768px 및 1024px 분기, hover, transition, box-shadow 정의
 
+**설계 이유 — 모바일 퍼스트와 점진적 확장 (평가 항목 #15)**
+
+모바일 퍼스트(Mobile First)는 작은 화면에서 필요한 기본 CSS를 미디어 쿼리 밖에 먼저 작성하고, 화면이 넓어질 때 필요한 스타일만 `min-width` 미디어 쿼리로 추가하는 방식이다. 모바일에서는 한 열 중심의 콘텐츠와 햄버거 메뉴를 기본으로 하고, 768px 이상에서는 태블릿에 적합한 배치와 가로 메뉴를, 1024px 이상에서는 데스크톱에 적합한 여백과 레이아웃을 적용한다. Grid의 `auto-fit`과 `minmax()`도 가용 너비에 따른 카드 배치를 돕는다.
+
+작은 화면의 공간 제약을 먼저 해결하면 핵심 콘텐츠와 조작 기능을 우선 설계할 수 있다. 큰 화면용 스타일을 먼저 만든 뒤 모바일에서 불필요한 속성을 반복해서 취소하는 대신, 공통 스타일을 재사용하고 필요한 부분만 확장하므로 중복과 충돌을 줄이고 유지보수가 쉬워진다. CSS 미디어 쿼리만으로 화면 크기에 대응할 수 있어 기기별 HTML을 따로 작성할 필요도 없다. 이는 작은 화면에서도 기본 기능을 제공하고 넓은 화면에서 표현을 점진적으로 개선하는 설계이다.
+
 **증거화면:**
 
 ![06-css-code.png](./evidence/06-css-code.png)
@@ -107,6 +113,25 @@ tree /F
 **수행 절차:** js/main.js에 querySelector, querySelectorAll, addEventListener, textContent, innerHTML, classList 작성
 
 **실행 결과 확인 기준:** click, scroll, input, submit 처리 코드 확인
+
+**설계 이유 — 인라인 이벤트 대신 addEventListener 사용 (평가 항목 #9)**
+
+HTML 태그에 `onclick`과 같은 인라인 이벤트 속성을 작성하는 대신, 외부 JavaScript 파일에서 DOM 요소를 선택하고 `addEventListener()`로 이벤트와 처리 함수를 연결한다. HTML은 문서 구조를 담당하고 JavaScript는 동작을 담당하도록 관심사를 분리하기 위한 선택이다.
+
+예를 들어 버튼의 클릭 이벤트는 다음과 같이 연결할 수 있다(설명용 비교 예시).
+
+```html
+<!-- 인라인 방식 -->
+<button onclick="toggleTheme()">테마 전환</button>
+```
+
+```javascript
+// 외부 JavaScript에서 연결하는 방식
+const button = document.querySelector('#theme-toggle');
+button.addEventListener('click', toggleTheme);
+```
+
+이 방식은 HTML을 수정하지 않고도 이벤트 처리 로직을 변경할 수 있으며, 같은 요소와 이벤트에 여러 리스너를 등록할 수 있다. 이름 있는 함수의 참조를 유지하면 `removeEventListener()`로 해제할 수도 있다. 클릭, 스크롤, 입력, 제출 이벤트를 JavaScript에서 관리하면 코드의 재사용성과 유지보수성이 높아지고 동작을 추적하거나 테스트하기도 쉬워진다.
 
 **증거화면:**
 
@@ -219,6 +244,18 @@ tree /F
 **수행 절차:** state 객체와 renderTheme, renderProjects, renderFieldError 확인
 
 **실행 결과 확인 기준:** 이벤트 → 상태 변경 → DOM 갱신 흐름 확인
+
+**설계 이유 — 상태 중앙화, 재렌더링 및 예측 가능성 (평가 항목 #14)**
+
+테마, 메뉴 열림 여부, API 요청 상태, 저장소 목록, 선택한 필터, 입력 오류를 하나의 `state` 객체에서 관리한다. 상태를 여러 이벤트 함수나 DOM 요소에 분산시키면 어느 값이 최신인지 판단하기 어렵고, 데이터와 화면이 서로 불일치할 수 있다. 중앙화된 상태를 화면의 기준 정보(Single Source of Truth)로 사용하면 현재 상태를 한 곳에서 확인하고 변경 원인을 추적할 수 있다.
+
+이벤트가 발생하면 관련 상태를 먼저 변경하고, `renderTheme()`, `renderProjects()`, `renderFieldError()` 등의 함수로 필요한 화면 영역을 갱신한다. 예를 들어 API 요청 시 `state.projectStatus`를 로딩 상태로 바꾸고 프로젝트 영역을 렌더링한 뒤, 응답에 따라 저장소 목록과 요청 상태를 변경하고 다시 렌더링한다. 언어별 필터 역시 원본 목록을 유지한 채 `state.filter`를 변경하고 프로젝트 영역을 다시 표시한다.
+
+```text
+사용자 이벤트 또는 API 응답 → state 변경 → 렌더링 함수 호출 → DOM 갱신
+```
+
+같은 상태에 대해 같은 렌더링 규칙을 적용하면 화면의 결과를 예측하기 쉬워지고 오류 재현과 디버깅도 수월해진다. 순수 JavaScript에서는 상태 변경만으로 화면이 자동 갱신되지 않으므로 렌더링 함수를 명시적으로 호출한다. 이러한 설계는 React의 상태 기반 UI와 재렌더링 개념을 이해하는 기초가 된다.
 
 **증거화면:**
 
