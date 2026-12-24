@@ -517,4 +517,4 @@ fetch와 async/await를 활용한 비동기 처리에서는 요청의 성공뿐 
 | 30-1 | [30-1-filter-all.png](./evidence/30-1-filter-all.png) | 보너스 1: All 필터 화면 (언어별 필터 검증 별도 필요) |
 | 31-1 | [31-1-system-light.png](./evidence/31-1-system-light.png) | 보너스 2: 시스템 라이트 모드 |
 | 31-2 | [31-2-system-dark.png](./evidence/31-2-system-dark.png) | 보너스 2: 시스템 다크 모드 |
-| 33 | [33-git-commit.png.png](./evidence/33-git-commit.png.png) | Git 초기화 및 커밋 |
+| 33 | [33-git-commit.png](./evidence/33-git-commit.png) | Git 초기화 및 커밋 |
