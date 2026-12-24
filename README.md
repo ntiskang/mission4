@@ -11,7 +11,7 @@
 - 환경: Windows PowerShell, VS Code, Live Server, Chrome, Git
 - 외부 프레임워크 미사용. 보너스 범위: 언어별 필터, 시스템 다크 모드 감지.
 
-> 검증 안내: 이 문서는 기존 42개 증거 목록에 맞춘 제출용 초안이다. 실제 로컬 파일, 캡처, 배포 상태는 확인하지 못했으므로 아래 결과는 합격 기준이며 실제 확인 후 PASS/FAIL을 기록한다. 기존 파일이 있다면 덮어쓰거나 다시 초기화하지 않는다.
+> 검증 안내: 이 문서는 제공된 실제 파일명 목록에 맞춘 제출용 초안이다. 실제 로컬 파일, 캡처, 배포 상태는 확인하지 못했으므로 아래 결과는 합격 기준이며 실제 확인 후 PASS/FAIL을 기록한다. 기존 파일이 있다면 덮어쓰거나 다시 초기화하지 않는다.
 
 ## 2. 프로젝트 구조
 
@@ -22,7 +22,7 @@ mission4/
 ├── css/style.css
 ├── js/main.js
 ├── images/profile.jpg
-└── evidence/ (01~42번 PNG)
+└── evidence/ (미션 4 증거화면 36개 PNG)
 ```
 
 ## 3. 미션 수행 절차 및 실행 결과
@@ -110,7 +110,7 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [08-dom-events.png](./evidence/08-dom-events.png)
+**증거화면:** [08-dom-events.png](./evidence/08-dom-events.png) / [08-javascript-dom-event.png](./evidence/08-javascript-dom-event.png)
 
 ### 09. 햄버거 메뉴
 
@@ -120,7 +120,7 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [09-hamburger.png](./evidence/09-hamburger.png)
+**증거화면:** 별도 파일 없음 — 모바일 화면에서 직접 확인 필요.
 
 ### 10. 다크 모드
 
@@ -130,7 +130,7 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [10-dark-mode.png](./evidence/10-dark-mode.png)
+**증거화면:** [10-1-light-mode.png](./evidence/10-1-light-mode.png) / [10-2-dark-mode.png](./evidence/10-2-dark-mode.png)
 
 ### 11. 스크롤 이벤트
 
@@ -140,7 +140,7 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [11-scroll-events.png](./evidence/11-scroll-events.png)
+**증거화면:** [11-2-after-scroll.png](./evidence/11-2-after-scroll.png)
 
 ### 12. 스크롤 애니메이션
 
@@ -150,7 +150,7 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [12-scroll-animation.png](./evidence/12-scroll-animation.png)
+**증거화면:** [12-3-animation-code.png](./evidence/12-3-animation-code.png) (코드 증거이며 실제 애니메이션 동작은 별도 확인 필요)
 
 ### 13. GitHub API JSON
 
@@ -160,7 +160,7 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [13-api-json.png](./evidence/13-api-json.png)
+**증거화면:** [13-github-api-json.png](./evidence/13-github-api-json.png)
 
 ### 14. 비동기 API 코드
 
@@ -170,7 +170,7 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [14-api-code.png](./evidence/14-api-code.png)
+**증거화면:** [14-api-async-code.png](./evidence/14-api-async-code.png)
 
 ### 15. 프로젝트 카드
 
@@ -180,7 +180,7 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [15-api-success.png](./evidence/15-api-success.png)
+**증거화면:** [15-project-rendering.png](./evidence/15-project-rendering.png)
 
 ### 16. 필수값 검증
 
@@ -190,7 +190,7 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [16-form-required.png](./evidence/16-form-required.png)
+**증거화면:** [16-required-validation.png](./evidence/16-required-validation.png)
 
 ### 17. 이메일 형식 검증
 
@@ -200,7 +200,7 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [17-form-email-error.png](./evidence/17-form-email-error.png)
+**증거화면:** [17-email-validation.png](./evidence/17-email-validation.png)
 
 ### 18. 폼 정상 제출
 
@@ -220,7 +220,7 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [19-state-management.png](./evidence/19-state-management.png)
+**증거화면:** [19-1-state-object.png](./evidence/19-1-state-object.png) / [19-2-render-function.png](./evidence/19-2-render-function.png)
 
 ### 20. 데스크톱 화면
 
@@ -230,7 +230,7 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [20-desktop.png](./evidence/20-desktop.png)
+**증거화면:** [20-desktop-responsive.png](./evidence/20-desktop-responsive.png)
 
 ### 21. 태블릿 화면
 
@@ -240,7 +240,7 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [21-tablet.png](./evidence/21-tablet.png)
+**증거화면:** [21-tablet-responsive.png](./evidence/21-tablet-responsive.png)
 
 ### 22. 모바일 화면
 
@@ -250,7 +250,7 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [22-mobile.png](./evidence/22-mobile.png)
+**증거화면:** [22-mobile-responsive.png](./evidence/22-mobile-responsive.png)
 
 ### 23. localStorage 저장
 
@@ -260,7 +260,7 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [23-local-storage.png](./evidence/23-local-storage.png)
+**증거화면:** [23-localstorage.png](./evidence/23-localstorage.png)
 
 ### 24. 테마 유지
 
@@ -270,7 +270,7 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [24-theme-persistence.png](./evidence/24-theme-persistence.png)
+**증거화면:** [24-darkmode-refresh.png](./evidence/24-darkmode-refresh.png)
 
 ### 25. API 로딩
 
@@ -300,7 +300,7 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [27-api-retry.png](./evidence/27-api-retry.png)
+**증거화면:** [27-api-retry-success.png](./evidence/27-api-retry-success.png)
 
 ### 28. 빈 데이터
 
@@ -320,7 +320,7 @@ tree /F
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [29-api-403.png](./evidence/29-api-403.png)
+**증거화면:** [29-1-http403-code.png](./evidence/29-1-http403-code.png) / [29-2-http403-result.png](./evidence/29-2-http403-result.png)
 
 ```javascript
 const originalFetch = window.fetch;
@@ -345,27 +345,17 @@ try {
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [30-project-filter.png](./evidence/30-project-filter.png)
+**증거화면:** [30-1-filter-all.png](./evidence/30-1-filter-all.png) (All 화면만 해당하며 개별 언어 필터 동작은 별도 확인 필요)
 
 ### 31. 시스템 테마
 
-**수행 절차:** localStorage.removeItem("portfolio-theme") 실행 후 Rendering에서 prefers-color-scheme: dark 설정 및 새로고침
+**수행 절차:** localStorage.removeItem("portfolio-theme") 실행 후 Rendering에서 prefers-color-scheme: light 및 dark를 각각 설정하고 새로고침
 
-**실행 결과 확인 기준:** 시스템 다크 모드 적용
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
-**증거화면:** [31-system-theme.png](./evidence/31-system-theme.png)
-
-### 32. 전체 기능 테스트
-
-**수행 절차:** 필수 기능과 보너스 기능 체크리스트 점검
-
-**실행 결과 확인 기준:** 항목별 실제 PASS/FAIL 기록
+**실행 결과 확인 기준:** 시스템 라이트 및 다크 모드 각각 적용
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [32-test-results.png](./evidence/32-test-results.png)
+**증거화면:** [31-1-system-light.png](./evidence/31-1-system-light.png) / [31-2-system-dark.png](./evidence/31-2-system-dark.png)
 
 ### 33. Git 초기화 및 커밋
 
@@ -375,107 +365,21 @@ try {
 
 **실제 결과:** 확인 후 기록 (PASS / FAIL)
 
-**증거화면:** [33-git-commit.png](./evidence/33-git-commit.png)
+**증거화면:** [33-git-commit.png.png](./evidence/33-git-commit.png.png)
 
-### 34. 원격 저장소 생성
+### GitHub 업로드 및 Pages 배포 (별도 증거화면 없음)
 
-**수행 절차:** GitHub에서 mission4 공개 저장소 생성 (이미 존재하면 재사용)
-
-**실행 결과 확인 기준:** 저장소 주소 확인
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
-**증거화면:** [34-github-create.png](./evidence/34-github-create.png)
-
-### 35. 원격 연결 및 push
-
-**수행 절차:** git remote -v; git push -u origin main
-
-**실행 결과 확인 기준:** origin 및 push 결과 확인
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
-**증거화면:** [35-git-push.png](./evidence/35-git-push.png)
-
-원격 저장소가 아직 연결되지 않은 경우에만 다음 명령을 실행한다.
+원격 저장소가 없다면 GitHub에서 mission4 공개 저장소를 생성한다. 기존 저장소가 있으면 재사용한다.
 
 ```powershell
-git remote add origin https://github.com/ntiskang/mission4.git
 git remote -v
+# origin이 없는 경우에만 실행
+git remote add origin https://github.com/ntiskang/mission4.git
 git push -u origin main
+git status
 ```
 
-### 36. GitHub 업로드
-
-**수행 절차:** GitHub 저장소 페이지 열기
-
-**실행 결과 확인 기준:** 소스 및 evidence 폴더 확인
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
-**증거화면:** [36-github-repository.png](./evidence/36-github-repository.png)
-
-### 37. Pages 설정
-
-**수행 절차:** Settings → Pages → Deploy from a branch → main → /(root) → Save
-
-**실행 결과 확인 기준:** 배포 설정 저장
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
-**증거화면:** [37-pages-settings.png](./evidence/37-pages-settings.png)
-
-### 38. Pages 배포 완료
-
-**수행 절차:** Actions 및 Pages 설정에서 배포 상태 확인
-
-**실행 결과 확인 기준:** 배포 성공 및 사이트 URL 확인
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
-**증거화면:** [38-pages-deployed.png](./evidence/38-pages-deployed.png)
-
-### 39. 배포 데스크톱
-
-**수행 절차:** 배포 URL에서 데스크톱 기능 검증
-
-**실행 결과 확인 기준:** 정상 접속 및 레이아웃
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
-**증거화면:** [39-deployed-desktop.png](./evidence/39-deployed-desktop.png)
-
-### 40. 배포 모바일
-
-**수행 절차:** 배포 URL에서 390px 및 메뉴 테스트
-
-**실행 결과 확인 기준:** 모바일 레이아웃 및 메뉴 동작
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
-**증거화면:** [40-deployed-mobile.png](./evidence/40-deployed-mobile.png)
-
-### 41. 배포 다크 모드
-
-**수행 절차:** 배포 URL에서 테마 전환 후 새로고침
-
-**실행 결과 확인 기준:** 다크 모드 유지
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
-**증거화면:** [41-deployed-dark.png](./evidence/41-deployed-dark.png)
-
-### 42. 최종 업로드
-
-**수행 절차:** git add .; git commit -m "Add README and mission evidence"; git push origin main; git status
-
-**실행 결과 확인 기준:** 원격 동기화 및 clean 상태 확인
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
-**증거화면:** [42-final-push.png](./evidence/42-final-push.png)
-
-42번 캡처를 저장한 후 `git add evidence/42-final-push.png`, `git commit -m "Add final push evidence"`, `git push origin main`으로 증거 자체도 업로드한다.
+GitHub 저장소의 Settings → Pages → Deploy from a branch → main → / (root) → Save 순서로 배포한다. 배포 후 사이트 접속, 반응형 레이아웃, API 연동, 다크 모드 및 폼 검증을 확인한다. 실제 배포 및 업로드 결과는 확인 후 기록한다. 이 단계에는 별도의 증거화면을 첨부하지 않는다.
 
 ## 4. 구현 기준 및 상태 관리
 
@@ -497,15 +401,15 @@ git push -u origin main
 | 필터 클릭 | state.filter | renderProjects |
 | 햄버거 클릭 | state.menuOpen | active 클래스 변경 |
 
-## 5. 최종 스크린샷
+## 5. 실행 스크린샷
 
 아래 이미지는 실제 파일을 저장하고 업로드하면 표시된다.
 
-![데스크톱](./evidence/39-deployed-desktop.png)
+![데스크톱](./evidence/20-desktop-responsive.png)
 
-![모바일](./evidence/40-deployed-mobile.png)
+![모바일](./evidence/22-mobile-responsive.png)
 
-![다크 모드](./evidence/41-deployed-dark.png)
+![다크 모드](./evidence/10-2-dark-mode.png)
 
 ## 6. 미션 수행을 통해 배운 점
 
@@ -519,7 +423,9 @@ fetch와 async/await를 활용한 비동기 처리에서는 요청의 성공뿐 
 
 가장 중요한 학습 내용은 이벤트 → 상태 변경 → 렌더링의 관계이다. 순수 JavaScript에서 직접 구현한 이 흐름은 React의 상태 기반 렌더링을 이해하는 토대가 된다. 일반모델링이론 관점에서도 요구사항을 파악하고 구조를 설계한 뒤 코드로 외화하고 실행 및 피드백을 통해 개선하는 모델링 과정으로 볼 수 있다.
 
-## 부록. 증거화면 목록
+## 부록. 미션 4 증거화면 목록
+
+파일명 기준으로 분류한 36개 파일이다. 실제 이미지 내용은 확인하지 않았다. 09번 햄버거 메뉴의 독립 증거는 없으며 32번은 사용하지 않는다. 33번 파일의 이중 확장자도 원본 그대로 유지한다.
 
 | 번호 | 증거파일 및 링크 | 증거 내용 |
 |---:|---|---|
@@ -531,37 +437,31 @@ fetch와 async/await를 활용한 비동기 처리에서는 요청의 성공뿐 
 | 06 | [06-css-code.png](./evidence/06-css-code.png) | CSS 스타일 작성 |
 | 07 | [07-css-preview.png](./evidence/07-css-preview.png) | CSS 적용 |
 | 08 | [08-dom-events.png](./evidence/08-dom-events.png) | DOM 및 이벤트 |
-| 09 | [09-hamburger.png](./evidence/09-hamburger.png) | 햄버거 메뉴 |
-| 10 | [10-dark-mode.png](./evidence/10-dark-mode.png) | 다크 모드 |
-| 11 | [11-scroll-events.png](./evidence/11-scroll-events.png) | 스크롤 이벤트 |
-| 12 | [12-scroll-animation.png](./evidence/12-scroll-animation.png) | 스크롤 애니메이션 |
-| 13 | [13-api-json.png](./evidence/13-api-json.png) | GitHub API JSON |
-| 14 | [14-api-code.png](./evidence/14-api-code.png) | 비동기 API 코드 |
-| 15 | [15-api-success.png](./evidence/15-api-success.png) | 프로젝트 카드 |
-| 16 | [16-form-required.png](./evidence/16-form-required.png) | 필수값 검증 |
-| 17 | [17-form-email-error.png](./evidence/17-form-email-error.png) | 이메일 형식 검증 |
+| 08 | [08-javascript-dom-event.png](./evidence/08-javascript-dom-event.png) | DOM 및 이벤트 |
+| 10-1 | [10-1-light-mode.png](./evidence/10-1-light-mode.png) | 라이트 모드 |
+| 10-2 | [10-2-dark-mode.png](./evidence/10-2-dark-mode.png) | 다크 모드 |
+| 11-2 | [11-2-after-scroll.png](./evidence/11-2-after-scroll.png) | 스크롤 이벤트 |
+| 12-3 | [12-3-animation-code.png](./evidence/12-3-animation-code.png) | 스크롤 애니메이션 코드 (동작 화면 아님) |
+| 13 | [13-github-api-json.png](./evidence/13-github-api-json.png) | GitHub API JSON |
+| 14 | [14-api-async-code.png](./evidence/14-api-async-code.png) | 비동기 API 코드 |
+| 15 | [15-project-rendering.png](./evidence/15-project-rendering.png) | 프로젝트 카드 |
+| 16 | [16-required-validation.png](./evidence/16-required-validation.png) | 필수값 검증 |
+| 17 | [17-email-validation.png](./evidence/17-email-validation.png) | 이메일 형식 검증 |
 | 18 | [18-form-success.png](./evidence/18-form-success.png) | 폼 정상 제출 |
-| 19 | [19-state-management.png](./evidence/19-state-management.png) | 상태 관리 |
-| 20 | [20-desktop.png](./evidence/20-desktop.png) | 데스크톱 화면 |
-| 21 | [21-tablet.png](./evidence/21-tablet.png) | 태블릿 화면 |
-| 22 | [22-mobile.png](./evidence/22-mobile.png) | 모바일 화면 |
-| 23 | [23-local-storage.png](./evidence/23-local-storage.png) | localStorage 저장 |
-| 24 | [24-theme-persistence.png](./evidence/24-theme-persistence.png) | 테마 유지 |
+| 19-1 | [19-1-state-object.png](./evidence/19-1-state-object.png) | 상태 객체 |
+| 19-2 | [19-2-render-function.png](./evidence/19-2-render-function.png) | 렌더링 함수 |
+| 20 | [20-desktop-responsive.png](./evidence/20-desktop-responsive.png) | 데스크톱 화면 |
+| 21 | [21-tablet-responsive.png](./evidence/21-tablet-responsive.png) | 태블릿 화면 |
+| 22 | [22-mobile-responsive.png](./evidence/22-mobile-responsive.png) | 모바일 화면 |
+| 23 | [23-localstorage.png](./evidence/23-localstorage.png) | localStorage 저장 |
+| 24 | [24-darkmode-refresh.png](./evidence/24-darkmode-refresh.png) | 테마 유지 |
 | 25 | [25-api-loading.png](./evidence/25-api-loading.png) | API 로딩 |
 | 26 | [26-api-error.png](./evidence/26-api-error.png) | API 오류 |
-| 27 | [27-api-retry.png](./evidence/27-api-retry.png) | API 재시도 |
+| 27 | [27-api-retry-success.png](./evidence/27-api-retry-success.png) | API 재시도 |
 | 28 | [28-api-empty.png](./evidence/28-api-empty.png) | 빈 데이터 |
-| 29 | [29-api-403.png](./evidence/29-api-403.png) | HTTP 403 모의 테스트 |
-| 30 | [30-project-filter.png](./evidence/30-project-filter.png) | 언어별 필터 |
-| 31 | [31-system-theme.png](./evidence/31-system-theme.png) | 시스템 테마 |
-| 32 | [32-test-results.png](./evidence/32-test-results.png) | 전체 기능 테스트 |
-| 33 | [33-git-commit.png](./evidence/33-git-commit.png) | Git 초기화 및 커밋 |
-| 34 | [34-github-create.png](./evidence/34-github-create.png) | 원격 저장소 생성 |
-| 35 | [35-git-push.png](./evidence/35-git-push.png) | 원격 연결 및 push |
-| 36 | [36-github-repository.png](./evidence/36-github-repository.png) | GitHub 업로드 |
-| 37 | [37-pages-settings.png](./evidence/37-pages-settings.png) | Pages 설정 |
-| 38 | [38-pages-deployed.png](./evidence/38-pages-deployed.png) | Pages 배포 완료 |
-| 39 | [39-deployed-desktop.png](./evidence/39-deployed-desktop.png) | 배포 데스크톱 |
-| 40 | [40-deployed-mobile.png](./evidence/40-deployed-mobile.png) | 배포 모바일 |
-| 41 | [41-deployed-dark.png](./evidence/41-deployed-dark.png) | 배포 다크 모드 |
-| 42 | [42-final-push.png](./evidence/42-final-push.png) | 최종 업로드 |
+| 29-1 | [29-1-http403-code.png](./evidence/29-1-http403-code.png) | HTTP 403 모의 테스트 코드 |
+| 29-2 | [29-2-http403-result.png](./evidence/29-2-http403-result.png) | HTTP 403 모의 테스트 결과 |
+| 30-1 | [30-1-filter-all.png](./evidence/30-1-filter-all.png) | All 필터 화면 (언어별 필터 검증 별도 필요) |
+| 31-1 | [31-1-system-light.png](./evidence/31-1-system-light.png) | 시스템 라이트 모드 |
+| 31-2 | [31-2-system-dark.png](./evidence/31-2-system-dark.png) | 시스템 다크 모드 |
+| 33 | [33-git-commit.png.png](./evidence/33-git-commit.png.png) | Git 초기화 및 커밋 |
