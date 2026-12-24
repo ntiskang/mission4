@@ -11,7 +11,7 @@
 - 환경: Windows PowerShell, VS Code, Live Server, Chrome, Git
 - 외부 프레임워크 미사용. 보너스 범위: 언어별 필터, 시스템 다크 모드 감지.
 
-> 검증 안내: 이 문서는 제공된 실제 파일명 목록에 맞춘 제출용 초안이다. 실제 로컬 파일, 캡처, 배포 상태는 확인하지 못했으므로 아래 결과는 합격 기준이며 실제 확인 후 PASS/FAIL을 기록한다. 기존 파일이 있다면 덮어쓰거나 다시 초기화하지 않는다.
+> 검증 안내: 이 문서는 제공된 실제 파일명 목록에 맞춘 제출용 초안이다. 실제 로컬 파일, 캡처, 배포 상태는 확인하지 못했으므로 아래 결과는 확인 기준이다. 기존 파일이 있다면 덮어쓰거나 다시 초기화하지 않는다.
 
 ## 2. 프로젝트 구조
 
@@ -33,8 +33,6 @@ mission4/
 
 **실행 결과 확인 기준:** Git 및 VS Code 버전 표시
 
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
 **증거화면:**
 
 ![01-environment.png](./evidence/01-environment.png)
@@ -44,8 +42,6 @@ mission4/
 **수행 절차:** tree /F
 
 **실행 결과 확인 기준:** index.html, css, js, images, evidence 확인
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
 
 **증거화면:**
 
@@ -62,8 +58,6 @@ tree /F
 
 **실행 결과 확인 기준:** 로컬 웹페이지 접속
 
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
 **증거화면:**
 
 ![03-live-server.png](./evidence/03-live-server.png)
@@ -73,8 +67,6 @@ tree /F
 **수행 절차:** index.html에 header, nav, main, section, article, footer 작성. alt 및 label for-id 연결, 외부 CSS와 defer 스크립트 연결
 
 **실행 결과 확인 기준:** 6개 영역과 접근성 속성 확인
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
 
 **증거화면:**
 
@@ -86,8 +78,6 @@ tree /F
 
 **실행 결과 확인 기준:** 스타일 적용 전 콘텐츠 표시
 
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
 **증거화면:**
 
 ![05-html-preview.png](./evidence/05-html-preview.png)
@@ -97,8 +87,6 @@ tree /F
 **수행 절차:** css/style.css에 :root, 다크 테마 변수, Flexbox, Grid, 미디어 쿼리 작성
 
 **실행 결과 확인 기준:** 768px 및 1024px 분기, hover, transition, box-shadow 정의
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
 
 **증거화면:**
 
@@ -110,8 +98,6 @@ tree /F
 
 **실행 결과 확인 기준:** 레이아웃과 프로필 이미지 표시
 
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
 **증거화면:**
 
 ![07-css-preview.png](./evidence/07-css-preview.png)
@@ -121,8 +107,6 @@ tree /F
 **수행 절차:** js/main.js에 querySelector, querySelectorAll, addEventListener, textContent, innerHTML, classList 작성
 
 **실행 결과 확인 기준:** click, scroll, input, submit 처리 코드 확인
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
 
 **증거화면:**
 
@@ -136,8 +120,6 @@ tree /F
 
 **실행 결과 확인 기준:** active 클래스 토글로 메뉴 열림 및 닫힘
 
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
 **증거화면:** 별도 파일 없음 — 모바일 화면에서 직접 확인 필요.
 
 ### 10. 다크 모드
@@ -145,8 +127,6 @@ tree /F
 **수행 절차:** 테마 버튼 클릭
 
 **실행 결과 확인 기준:** data-theme 변경 및 색상 전환
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
 
 **증거화면:**
 
@@ -160,8 +140,6 @@ tree /F
 
 **실행 결과 확인 기준:** 헤더 배경 변경, 상단 이동 버튼 표시, 부드러운 이동
 
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
 **증거화면:**
 
 ![11-2-after-scroll.png](./evidence/11-2-after-scroll.png)
@@ -171,8 +149,6 @@ tree /F
 **수행 절차:** 아래 섹션으로 스크롤
 
 **실행 결과 확인 기준:** IntersectionObserver threshold 0.2로 등장 효과
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
 
 **증거화면:** (코드 증거이며 실제 애니메이션 동작은 별도 확인 필요)
 
@@ -184,8 +160,6 @@ tree /F
 
 **실행 결과 확인 기준:** 공개 저장소 JSON 배열 확인
 
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
 **증거화면:**
 
 ![13-github-api-json.png](./evidence/13-github-api-json.png)
@@ -195,8 +169,6 @@ tree /F
 **수행 절차:** fetch, async/await, response.ok, try/catch, map, 구조분해 할당, 템플릿 리터럴 확인
 
 **실행 결과 확인 기준:** 요청 및 상태별 렌더링 코드 확인
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
 
 **증거화면:**
 
@@ -208,8 +180,6 @@ tree /F
 
 **실행 결과 확인 기준:** 저장소 이름, 설명, 언어, 별 수, 링크 표시
 
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
 **증거화면:**
 
 ![15-project-rendering.png](./evidence/15-project-rendering.png)
@@ -219,8 +189,6 @@ tree /F
 **수행 절차:** 빈 폼 제출
 
 **실행 결과 확인 기준:** 각 필드 근처 필수 입력 오류 표시
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
 
 **증거화면:**
 
@@ -232,8 +200,6 @@ tree /F
 
 **실행 결과 확인 기준:** 오류 표시 및 수정 시 제거
 
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
 **증거화면:**
 
 ![17-email-validation.png](./evidence/17-email-validation.png)
@@ -244,8 +210,6 @@ tree /F
 
 **실행 결과 확인 기준:** preventDefault로 새로고침 방지 및 검증 성공 메시지 표시. 실제 이메일 전송 없음
 
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
 **증거화면:**
 
 ![18-form-success.png](./evidence/18-form-success.png)
@@ -255,8 +219,6 @@ tree /F
 **수행 절차:** state 객체와 renderTheme, renderProjects, renderFieldError 확인
 
 **실행 결과 확인 기준:** 이벤트 → 상태 변경 → DOM 갱신 흐름 확인
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
 
 **증거화면:**
 
@@ -270,8 +232,6 @@ tree /F
 
 **실행 결과 확인 기준:** 가로 메뉴와 다열 카드
 
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
 **증거화면:**
 
 ![20-desktop-responsive.png](./evidence/20-desktop-responsive.png)
@@ -281,8 +241,6 @@ tree /F
 **수행 절차:** 768px 화면 확인
 
 **실행 결과 확인 기준:** 가로 메뉴 및 반응형 카드
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
 
 **증거화면:**
 
@@ -294,8 +252,6 @@ tree /F
 
 **실행 결과 확인 기준:** 햄버거 메뉴와 가로 넘침 없는 배치
 
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
 **증거화면:**
 
 ![22-mobile-responsive.png](./evidence/22-mobile-responsive.png)
@@ -305,8 +261,6 @@ tree /F
 **수행 절차:** F12 → Application → Local Storage
 
 **실행 결과 확인 기준:** portfolio-theme 키에 dark 또는 light 저장
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
 
 **증거화면:**
 
@@ -318,8 +272,6 @@ tree /F
 
 **실행 결과 확인 기준:** 다크 모드 유지
 
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
 **증거화면:**
 
 ![24-darkmode-refresh.png](./evidence/24-darkmode-refresh.png)
@@ -329,8 +281,6 @@ tree /F
 **수행 절차:** Network에서 느린 네트워크 설정 후 새로고침
 
 **실행 결과 확인 기준:** 로딩 중... 표시
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
 
 **증거화면:**
 
@@ -342,8 +292,6 @@ tree /F
 
 **실행 결과 확인 기준:** 오류 메시지와 재시도 버튼 표시
 
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
 **증거화면:**
 
 ![26-api-error.png](./evidence/26-api-error.png)
@@ -353,8 +301,6 @@ tree /F
 **수행 절차:** 차단 해제 또는 Online 복구 후 다시 시도 클릭
 
 **실행 결과 확인 기준:** 프로젝트 카드 복구
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
 
 **증거화면:**
 
@@ -366,8 +312,6 @@ tree /F
 
 **실행 결과 확인 기준:** 표시할 프로젝트가 없습니다. (상태 모의 테스트)
 
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
 **증거화면:**
 
 ![28-api-empty.png](./evidence/28-api-empty.png)
@@ -377,8 +321,6 @@ tree /F
 **수행 절차:** 아래 모의 fetch 코드 실행
 
 **실행 결과 확인 기준:** API 호출 제한 오류 및 재시도 표시
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
 
 **증거화면:**
 
@@ -407,8 +349,6 @@ try {
 
 **실행 결과 확인 기준:** filter로 해당 언어 카드만 표시
 
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
-
 **증거화면:** (All 화면만 해당하며 개별 언어 필터 동작은 별도 확인 필요)
 
 ![30-1-filter-all.png](./evidence/30-1-filter-all.png)
@@ -418,8 +358,6 @@ try {
 **수행 절차:** localStorage.removeItem("portfolio-theme") 실행 후 Rendering에서 prefers-color-scheme: light 및 dark를 각각 설정하고 새로고침
 
 **실행 결과 확인 기준:** 시스템 라이트 및 다크 모드 각각 적용
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
 
 **증거화면:**
 
@@ -432,8 +370,6 @@ try {
 **수행 절차:** git init; git branch -M main; git add .; git commit -m "Complete Mission 4 responsive portfolio"; git log --oneline
 
 **실행 결과 확인 기준:** 커밋 생성
-
-**실제 결과:** 확인 후 기록 (PASS / FAIL)
 
 **증거화면:**
 
